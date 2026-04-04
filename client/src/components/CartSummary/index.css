@@ -1,0 +1,24 @@
+.total-order-card {
+  margin-left: auto;
+  width: 30vw;
+  padding: 10px;
+}
+.cart-btn {
+  width: 97%;
+  border: 0px;
+  border-radius: 3px;
+  background-color: #0b69ff;
+  color: #ffffff;
+  font-family: 'Roboto';
+  text-align: center;
+  height: 5vh;
+}
+.total-order-text {
+  color: #616e7c;
+  font-family: 'Roboto';
+}
+.order-span {
+  color: #171f46;
+  font-family: 'Roboto';
+  font-weight: bold;
+}
