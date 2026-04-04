@@ -15,7 +15,7 @@ app.use("/api/products", productRoutes);
 
 
 app.get("/", (req, res) => {
-  res.send("Career Learning Portal API running");
+  res.send("API is running");
 });
 
 
